@@ -73,3 +73,18 @@ git remote add origin https://github.com/usuario/UF1467_EC02_nombre_apellido.git
 git branch -M main
 git push -u origin main
 ```
+## Imagen de ejemplo
+
+![Logo Git](git.png)
+
+## Errores comunes
+
+● ❌ No usar Markdown correctamente
+● ❌ No hacer commit
+● ❌ No subir a GitHub
+● ❌ README vacío o incompleto
+
+## Comandos adicionales
+
+- **git clone URL**: clona un repositorio remoto en tu ordenador
+- **git pull**: descarga los cambios más recientes desde GitHub
