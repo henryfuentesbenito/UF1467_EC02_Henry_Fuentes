@@ -24,7 +24,7 @@ Algunos comandos básicos de Git son:
 
 El flujo básico de trabajo con Git y GitHub es el siguiente:
 
-1. **Crear repositorio**
+### 1. **Crear repositorio**
 
    Primero se crea una carpeta para el proyecto y se inicializa Git:
 
@@ -32,4 +32,44 @@ El flujo básico de trabajo con Git y GitHub es el siguiente:
    mkdir evaluacion-git
    cd evaluacion-git
    git init
+   ```
 
+### 2. **Añadir archivos**
+
+Después se crea el archivo README.md y se añade al repositorio:
+
+```bash
+git add .
+```
+
+### 3. **Hacer commit**
+
+Luego se guardan los cambios con un mensaje:
+
+```bash
+git commit -m "README inicial"
+```
+
+### 4. **Subir a GitHub**
+
+Finalmente se conecta el repositorio local con GitHub y se sube el proyecto:
+
+```bash
+git remote add origin https://github.com/usuario/UF1467_EC02_nombre_apellido.git
+git branch -M main
+git push -u origin main
+```
+
+## Ejemplo práctico
+
+```bash
+mkdir evaluacion-git
+cd evaluacion-git
+git init
+echo "# Guía básica de Git y GitHub" > README.md
+git add .
+git commit -m "README inicial"
+git remote add origin https://github.com/usuario/UF1467_EC02_nombre_apellido.git
+git branch -M main
+git push -u origin main
+```
